@@ -1,0 +1,2 @@
+# Only needed for `python fix_books.py --validate`. The fix step has no deps.
+lxml>=4.9

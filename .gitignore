@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+fix-report.log
+
+# generated output; keep the folder, ignore its contents
+fixed-books/*
+!fixed-books/.gitkeep
